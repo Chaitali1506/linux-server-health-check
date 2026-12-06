@@ -1,3 +1,5 @@
+![Linux Server Health Check Workflow](Linux%20Server%20Health%20Check%20Workflow.png)
+
 # Linux Server Health Check Automation
 
 ## Project Overview
@@ -7,6 +9,25 @@ This project is a Linux Server Health Check Automation script developed using Ba
 It monitors important server resources such as CPU usage, memory usage, disk utilization, and system services.
 
 The script automatically checks server health and displays alert messages when resource usage exceeds the configured threshold.
+
+## Environment Setup
+
+This project was developed and tested using Ubuntu on Windows Subsystem for Linux (WSL).
+
+### Steps Followed
+
+1. Installed Ubuntu using WSL on Windows.
+2. Opened Ubuntu terminal.
+3. Accessed the project directory from Windows.
+4. Executed the Bash script in Ubuntu.
+5. Verified CPU, Memory and Disk usage.
+
+### WSL Installation
+
+Run this command in Windows PowerShell:
+
+```powershell
+wsl --install -d Ubuntu
 
 ## Technologies Used
 
